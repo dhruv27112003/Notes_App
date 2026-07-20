@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = '/api/notes';
+const API_BASE_URL = 'https://notes-app-4d72.onrender.com/api/notes';
 
 const noteService = {
     /**
