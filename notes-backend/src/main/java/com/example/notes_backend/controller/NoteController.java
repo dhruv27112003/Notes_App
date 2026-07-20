@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("https://notes-app-4d72.onrender.com/api/notes")
+@RequestMapping("/api/notes")
 @RequiredArgsConstructor
 public class NoteController {
 

@@ -14,7 +14,8 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**") // Apply CORS to all endpoints in the application
-                        .allowedOrigins("http://localhost:5173", "http://localhost:5174") // Allow our React frontend
+                        .allowedOrigins("http://localhost:5173", "http://localhost:5174",
+                                "https://notes-app-4d72.onrender.com") // Allow our React frontend
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS") // Allowed HTTP methods
                         .allowedHeaders("*") // Allow all request headers
                         .allowCredentials(true); // Allow sending cookies or authorization headers if needed
